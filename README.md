@@ -6,7 +6,7 @@ This portfolio is a small desktop on the web. Open a window to explore my work, 
 
 ## Inside the desktop
 
-- **Selected Works** — a look at projects including Last Hex, Auth Log Parser and IGTS DTU.
+- **Selected Works** — a look at projects including Ctrl-Z, Last Hex, Auth Log Parser and IGTS DTU.
 - **About and Résumé** — an introduction to my interests and background.
 - **Terminal** — a simulated terminal with commands to explore the portfolio; type `help` to get started.
 - **Desktop Radio** — optional lo-fi and ambient music, with credits in [MUSIC-CREDITS.md](MUSIC-CREDITS.md).

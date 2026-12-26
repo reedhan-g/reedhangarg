@@ -6,7 +6,7 @@ const h = React.createElement;
 const apps = {about:'about',projects:'works',works:'works',resume:'resume',contact:'contact',games:'games',terminal:'terminal',settings:'settings'};
 const themes = ['vintage','paper','midnight'];
 const commands = ['help','ls','pwd','cd','cat','echo','whoami','date','open','theme','github','linkedin','email','history','clear'];
-const files = {'about.txt':'Reedhan Garg — DTU student exploring web development, cybersecurity and competitive programming.','resume.txt':'Student at Delhi Technological University. Interests include Python, C, web development and cybersecurity.','contact.txt':'Email: reedhangarg08@gmail.com\nGitHub: github.com/reedhan-g\nLinkedIn: linkedin.com/in/reedhan-garg/','projects.txt':'Last Hex · Auth Log Parser · IGTS DTU. Type open projects for details.'};
+const files = {'about.txt':'Reedhan Garg — DTU student exploring web development, cybersecurity and competitive programming.','resume.txt':'Student at Delhi Technological University. Interests include Python, C, web development and cybersecurity.','contact.txt':'Email: reedhangarg08@gmail.com\nGitHub: github.com/reedhan-g\nLinkedIn: linkedin.com/in/reedhan-garg/','projects.txt':'Ctrl-Z · Last Hex · Auth Log Parser · IGTS DTU. Type open projects for details.'};
 const help = [
  'help                  Show this command list',
  'ls                    List available files',

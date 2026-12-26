@@ -178,6 +178,25 @@ h2 { font-size:clamp(30px,4vw,42px); font-weight:600; }
   .project-grid .project-tile:hover { transform: none; }
 }
 
+/* Ctrl-Z artwork: keycap icon on cards, glowing isometric city in the detail view. */
+.project-art.ctrlz { background:#101c21; color:#d6ebe3; }
+.project-art.ctrlz img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:contain; }
+.project-art.ctrlz img.ctrlz-scene { object-fit:cover; object-position:center; }
+.project-detail .project-art.ctrlz { height:220px; background:#101c21; box-shadow:inset 0 0 0 1px rgba(140,231,217,.2); }
+@media (max-width:699px) {
+  .project-detail .project-art.ctrlz { height:190px; }
+}
+
+/* Games window: linked game entries reuse the Works project cards. */
+.game-more { margin-top:26px; padding-top:22px; border-top:1px solid var(--bar); text-align:left; }
+.game-more > .eyebrow { margin:0 0 14px; color:var(--muted); text-align:center; }
+.game-grid { padding:0; gap:12px; }
+.game-grid a.project-tile { text-decoration:none; }
+@media (max-width:699px) {
+  .game-content { padding:23px 16px 28px; }
+  .game-more { margin-top:20px; padding-top:18px; }
+}
+
 /* A pixel-style move cursor matches the desktop's custom pointer. */
 .titlebar {
   cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='29' height='29' viewBox='0 0 29 29' shape-rendering='crispEdges'%3E%3Cpath d='M14 2 8 8h4v4H8V8l-6 6 6 6v-4h4v4H8l6 6 6-6h-4v-4h4v4l6-6-6-6v4h-4V8h4z' fill='%23ffffff' stroke='%231e2629' stroke-width='1.25' stroke-linejoin='miter'/%3E%3C/svg%3E") 14 14, move;
